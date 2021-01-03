@@ -7,3 +7,5 @@ https://qiita.com/rubytomato@github/items/b83caa01fc9c4993f526
 2. ダウンロードした実行ファイルを \web-service\firebase-hosting に移動させる
 3. ```> firebase login``` コマンドを実行しログインする。
 4. ```> firebase serve``` コマンドを実行で起動できる...?
+
+ログインしなくてもローカルのデプロイはできる...?
